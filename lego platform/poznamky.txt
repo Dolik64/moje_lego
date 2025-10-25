@@ -1,0 +1,29 @@
+Přepsaný seznam ve standardním formátu:
+	1.	Baseplate 32x32 (LEGO ID: 3811 nebo 10701 pro světle šedou)
+	2.	75x Plate 3x4 with 4 Studs (Modified Plate) (LEGO ID: 88646)
+	3.	60x Bow 1x8x2 (Curved Slope 1x8x2) (LEGO ID: 42918)
+	4.	21x Brick 1x16 (LEGO ID: 2465)
+	5.	20x Brick 2x8 (LEGO ID: 3007)
+	6.	10x Plate 2x3 (LEGO ID: 3021)
+	7.	8x Bow 1x4 (Curved Slope 1x4) (LEGO ID: 6191)
+	8.	6x Brick 2x2 (LEGO ID: 3003)
+	9.	5x Brick 1x2x2 (Tall Brick 1x2x2) (LEGO ID: 3245)
+	10.	6x Brick 1x1 (LEGO ID: 3005)
+	11.	3x Brick 1x2 (LEGO ID: 3004)
+	12.	2x Brick 1x8 (LEGO ID: 3008)
+	13.	2x Plate 2x16 (LEGO ID: 4282)
+
+
+	    1 base plate 32x32
+    75 plates 3x4 with 4 nobs
+    60 bows 1x8x2
+    21 brick 1x16
+    20 brick 2x8
+    10 plates 2x3
+    8 bows 1x4
+    6 bricks 2x2
+    5 bricks 1x2x2
+    6 bricks 1x1
+    3 1x2
+    2 bricks 1x8
+    2 plates 2x16
